@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "version": "1.3.0-beta.2",
+      "size": 189761141,
+      "notes": "Wini 1.3.0-beta.2 · Windows x64 便携内测版\r\n\r\nSHA-256\r\n478AC556790382F1100E1DEFFFD11BC287BA0F745F5FD873214311F221AE8EA5\r\n"
+    }
+  ]
+}
